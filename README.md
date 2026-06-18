@@ -37,5 +37,8 @@ Este projeto foi desenvolvido com o objetivo de praticar:
 
 ## 💻 Como Executar
 
-git clone https://github.com/seuusuario/pokedex.git
+```bash
+git clone https://github.com/AlanisDill/Pokedex-com-JS-HTML-e-CSS.git
+```
 
+Abra o arquivo `index.html` ou execute o projeto utilizando o Live Server.
