@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="icon" href="/imagens/faveicon.ditto.png">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Jersey+10&family=Lobster&family=Pixelify+Sans:wght@400..700&family=Playfair+Display&display=swap');
+    </style>
+    <script defer src="/js/script.js"></script>
+</head>
+<body>
+    <main>
+        <img src="/imagens/base_pokedex.png" alt="Base Pokedex" class="pokedex">
+
+        <img src="#" alt="pokemon" class="pokemon_imagen">  
+
+    <h1 class="pokemon_data">
+
+        <span class="pokemon_number"></span> - 
+
+        <span class="pokemon_name"></span>
+    </h1>
+
+    <form class="form">
+    <input 
+    type="search"
+            class="input_search"
+            placeholder="Name or Number"
+            required
+            >
+    </form>
+
+    <div class="buttons">
+
+        <button id="btn-prev" class="button">
+            &lt; PREV
+        </button>
+
+        <button id="btn-next" class="button">
+            NEXT &gt;
+        </button> 
+
+    </div>
+
+    </main>
+</body>
+</html>
